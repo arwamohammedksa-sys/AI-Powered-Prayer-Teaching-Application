@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorPrimaryLight">#E8F5E9</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#8BC34A</color>
+    <color name="colorBackground">#FFFFFF</color>
+    <color name="colorText">#333333</color>
+    <color name="colorDivider">#DDDDDD</color>
+    <color name="colorFajr">#FF5722</color>
+    <color name="colorDhuhr">#FFC107</color>
+    <color name="colorAsr">#2196F3</color>
+    <color name="colorMaghrib">#9C27B0</color>
+    <color name="colorIsha">#3F51B5</color>
+    <color name="colorOptional">#795548</color>
+    <color name="colorWarning">#F44336</color>
+    <color name="colorLowAccuracy">#F44336</color>
+    <color name="colorMediumAccuracy">#FFC107</color>
+    <color name="colorHighAccuracy">#4CAF50</color>
+</resources>

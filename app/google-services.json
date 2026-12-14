@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1015611722222",
+    "firebase_url": "https://ai-powered-prayer-default-rtdb.firebaseio.com",
+    "project_id": "ai-powered-prayer",
+    "storage_bucket": "ai-powered-prayer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1015611722222:android:cf0d507e5be0da2a65a6ff",
+        "android_client_info": {
+          "package_name": "com.example.android.aipoweredprayerteachingapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1015611722222-pki9lvrvqb0s4d99u0r5emb3hb17c0pp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAD5fLgcFkGalmFJJx2bMbBbEUS-W1KFs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1015611722222-pki9lvrvqb0s4d99u0r5emb3hb17c0pp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

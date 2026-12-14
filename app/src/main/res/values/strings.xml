@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تعليم الصلاة</string>
+    <string name="app_logo_description">شعار التطبيق</string>
+
+    <!-- Welcome Page -->
+    <string name="islamic_greeting">السلام عليكم ورحمة الله وبركاته</string>
+    <string name="app_title_arabic">تعلم الصلاة بالذكاء الاصطناعي</string>
+    <string name="app_purpose_description">تطبيق متكامل لتعليم الصلاة باستخدام الذكاء الاصطناعي مع تتبع حركاتك وتصحيح تلاوتك بشكل مباشر</string>
+
+    <!-- Authentication -->
+    <string name="authentication_title">تسجيل الدخول</string>
+    <string name="email_hint">البريد الإلكتروني</string>
+    <string name="password_hint">كلمة المرور</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="register_text">ليس لديك حساب؟ سجل الآن</string>
+    <string name="or_text">أو</string>
+    <string name="google_login">جوجل</string>
+    <string name="guest_login">ضيف</string>
+
+    <!-- Privacy Statement -->
+    <string name="privacy_statement">هذا التطبيق يحتاج إلى الوصول إلى الكاميرا والميكروفون لتحليل حركات الصلاة وتلاوتك. جميع بياناتك محمية ولن تُستخدم لأغراض أخرى.</string>
+
+    <!-- Language -->
+    <string name="arabic_language">العربية</string>
+    <string name="english_language">English</string>
+
+    <!-- Colors used in the layout -->
+    <string name="back_button_description">زر الرجوع</string>
+    <string name="register_title">إنشاء حساب جديد</string>
+    <string name="register_subtitle">أدخل بياناتك لبدء رحلة تعلم الصلاة</string>
+    <string name="full_name_hint">الاسم الكامل</string>
+    <string name="confirm_password_hint">تأكيد كلمة المرور</string>
+    <string name="gender_label">الجنس</string>
+    <string name="gender_male">ذكر</string>
+    <string name="gender_female">أنثى</string>
+    <string name="age_hint">العمر</string>
+    <string name="terms_agreement">أوافق على شروط الاستخدام وسياسة الخصوصية</string>
+    <string name="register_button">إنشاء الحساب</string>
+    <string name="login_redirect">لديك حساب بالفعل؟ تسجيل الدخول</string>
+    <string name="privacy_policy_link">سياسة الخصوصية</string>
+
+    <!-- Registration Validation Messages -->
+    <string name="error_name_required">يجب إدخال الاسم الكامل</string>
+    <string name="error_email_required">يجب إدخال البريد الإلكتروني</string>
+    <string name="error_invalid_email">يرجى إدخال بريد إلكتروني صحيح</string>
+    <string name="error_password_required">يجب إدخال كلمة المرور</string>
+    <string name="error_password_length">يجب أن تتكون كلمة المرور من 6 أحرف على الأقل</string>
+    <string name="error_passwords_not_match">كلمات المرور غير متطابقة</string>
+    <string name="error_age_required">يجب إدخال العمر</string>
+    <string name="error_terms_required">يجب الموافقة على الشروط والأحكام</string>
+    <string name="registration_success">تم إنشاء الحساب بنجاح!</string>
+
+    <string name="dashboard_title">لوحة المعلومات</string>
+    <string name="welcome_user">مرحباً، %1$s</string>
+    <string name="daily_quote_label">حديث اليوم</string>
+    <string name="sample_quote">من حسن إسلام المرء تركه ما لا يعنيه</string>
+
+    <!-- Continue Learning Section -->
+    <string name="continue_learning">استكمل التعلم</string>
+    <string name="prayer_ruku_title">تعلم الركوع</string>
+    <string name="continue_from_last_session">استكمل من جلستك الأخيرة</string>
+    <string name="continue_button_description">استكمل التعلم</string>
+    <string name="prayer_icon_description">رمز الصلاة</string>
+
+    <!-- Prayer Tiles Section -->
+    <string name="prayers_section_title">الصلوات</string>
+    <string name="progress_icon_description">رمز التقدم</string>
+
+    <!-- Progress Section -->
+    <string name="progress_section_title">التقدم اليومي</string>
+    <string name="weekly_progress">التقدم الأسبوعي</string>
+    <string name="total_practice_time">إجمالي وقت التدريب</string>
+    <string name="practice_sessions">عدد الجلسات</string>
+
+    <!-- Achievements Section -->
+    <string name="achievements_title">الإنجازات الأخيرة</string>
+    <string name="achievement_badge_description">شارة الإنجاز</string>
+    <string name="achievement_sample_title">إتقان الركوع</string>
+    <string name="achievement_sample_description">لقد أتممت الركوع بشكل صحيح 5 مرات متتالية</string>
+
+    <!-- Reminders Section -->
+    <string name="reminders_title">تذكير التدريب اليومي</string>
+    <string name="reminder_icon_description">رمز التذكير</string>
+    <string name="today_reminder">تذكير اليوم</string>
+    <string name="reminder_message">حان الوقت لتدريب الصلاة اليومي، هيا نبدأ!</string>
+    <string name="snooze_reminder">تأجيل</string>
+    <string name="start_practice">ابدأ التدريب</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_learn">التعلم</string>
+    <string name="nav_practice">التدريب</string>
+    <string name="nav_profile">الملف</string>
+
+    <!-- Prayer Selection Page -->
+    <string name="prayer_selection_title">اختيار الصلاة</string>
+    <string name="overall_progress">التقدم الإجمالي</string>
+    <string name="progress_description">تعلم جميع الصلوات بشكل صحيح</string>
+
+    <!-- Prayer Categories -->
+    <string name="obligatory_prayers">الصلوات المفروضة</string>
+    <string name="optional_prayers">الصلوات السنة</string>
+    <string name="view_details">عرض التفاصيل</string>
+    <string name="more_optional_prayers">المزيد من السنن</string>
+
+    <!-- Obligatory Prayers -->
+    <string name="fajr_prayer">صلاة الفجر</string>
+    <string name="fajr_description">ركعتان</string>
+    <string name="fajr_prayer_description">رمز صلاة الفجر</string>
+
+    <string name="dhuhr_prayer">صلاة الظهر</string>
+    <string name="dhuhr_description">أربع ركعات</string>
+    <string name="dhuhr_prayer_description">رمز صلاة الظهر</string>
+
+    <string name="asr_prayer">صلاة العصر</string>
+    <string name="asr_description">أربع ركعات</string>
+    <string name="asr_prayer_description">رمز صلاة العصر</string>
+
+    <string name="maghrib_prayer">صلاة المغرب</string>
+    <string name="maghrib_description">ثلاث ركعات</string>
+    <string name="maghrib_prayer_description">رمز صلاة المغرب</string>
+
+    <string name="isha_prayer">صلاة العشاء</string>
+    <string name="isha_description">أربع ركعات</string>
+    <string name="isha_prayer_description">رمز صلاة العشاء</string>
+
+    <!-- Optional Prayers -->
+    <string name="duha_prayer">صلاة الضحى</string>
+    <string name="duha_description">ركعتان إلى ثمان ركعات</string>
+    <string name="duha_prayer_description">رمز صلاة الضحى</string>
+
+    <string name="tahajjud_prayer">صلاة التهجد</string>
+    <string name="tahajjud_description">ركعتان أو أكثر</string>
+    <string name="tahajjud_prayer_description">رمز صلاة التهجد</string>
+
+    <!-- Tutorial Mode -->
+    <string name="tutorial_title">وضع التعليم</string>
+    <string name="tutorial_progress">التقدم</string>
+    <string name="standing_position">وضع القيام</string>
+
+    <!-- Video Controls -->
+    <string name="play_pause_description">تشغيل/إيقاف</string>
+    <string name="fullscreen_description">ملء الشاشة</string>
+    <string name="replay_description">إعادة التشغيل</string>
+
+    <!-- Tutorial Steps -->
+    <string name="step_title_example">وضعية اليدين أثناء القيام</string>
+    <string name="step_description_example">بعد قول \"الله أكبر\" للتكبيرة الأولى، ضع يدك اليمنى فوق اليسرى واجعلهما على صدرك. انظر إلى موضع السجود مع الحفاظ على استقامة الظهر والرأس. احرص على وضع قدميك بمسافة مناسبة (تقريبًا بعرض الكتفين) مع توجيه أصابع القدمين نحو القبلة.</string>
+
+    <!-- Recitation Section -->
+    <string name="recitation_title">التلاوة</string>
+    <string name="recitation_icon_description">رمز التلاوة</string>
+    <string name="play_recitation_description">تشغيل التلاوة</string>
+    <string name="recitation_arabic_example">سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ</string>
+    <string name="recitation_transliteration_example">Subhaanaka Allaahumma wa bihamdika, wa tabaaraka ismuka, wa ta\'aalaa jadduka, wa laa ilaaha ghayruka</string>
+    <string name="recitation_translation_example">سبحانك اللهم وبحمدك، وتبارك اسمك، وتعالى جدك، ولا إله غيرك</string>
+    <string name="practice_recitation">تدرب على التلاوة</string>
+
+    <!-- Notes and Mistakes -->
+    <string name="important_notes">ملاحظات مهمة</string>
+    <string name="prayer_fajr">صلاة الفجر </string>
+    <string name="notes_icon_description">رمز الملاحظات</string>
+    <string name="notes_example">- وضع اليدين على الصدر هو السنة المؤكدة\n- الحفاظ على الخشوع والتركيز أثناء القيام من أهم أركان الصلاة\n- تذكر أن تحافظ على استقامة ظهرك طوال فترة القيام</string>
+
+    <string name="common_mistakes">الأخطاء الشائعة</string>
+    <string name="mistakes_icon_description">رمز الأخطاء</string>
+    <string name="mistakes_example">- وضع اليدين بشكل غير صحيح تحت السرة أو فوق البطن\n- عدم الالتفات إلى موضع السجود والنظر بعيدًا\n- الانحناء قليلاً أثناء القيام مما يؤثر على صحة الصلاة</string>
+
+    <!-- Navigation -->
+    <string name="previous_step">السابق</string>
+    <string name="next_step">التالي</string>
+
+    <string name="practice_mode_title">وضع التدريب</string>
+
+    <!-- Tabs -->
+    <string name="posture_practice">تدريب الحركات</string>
+    <string name="recitation_practice">تدريب التلاوة</string>
+
+    <!-- Camera View -->
+    <string name="pose_overlay_description">تتبع وضعية الجسم</string>
+    <string name="reference_posture_description">الوضعية الصحيحة</string>
+    <string name="correct_position">الوضعية الصحيحة</string>
+    <string name="accuracy_icon_description">رمز الدقة</string>
+
+    <!-- Recitation Practice -->
+    <string name="recitation_instructions">اقرأ النص التالي بصوت واضح</string>
+    <string name="recitation_text_example">اللَّهُ أَكْبَرُ</string>
+    <string name="listen_to_correct_recitation">استمع إلى التلاوة الصحيحة</string>
+    <string name="play_reference_audio">تشغيل المرجع الصوتي</string>
+    <string name="tap_to_start_recording">انقر للبدء في التسجيل</string>
+    <string name="record_voice_button_description">زر تسجيل الصوت</string>
+
+    <!-- Feedback -->
+    <string name="feedback_icon_description">رمز التعليقات</string>
+    <string name="real_time_feedback">تعليقات فورية</string>
+    <string name="expand_feedback_description">توسيع التعليقات</string>
+    <string name="feedback_example">أحسنت! وضعية يديك صحيحة، لكن يمكنك تحسين استقامة ظهرك قليلاً</string>
+    <string name="correction_suggestions">اقتراحات للتصحيح</string>
+    <string name="correction_suggestions_example">1. حافظ على استقامة ظهرك بشكل كامل\n2. ارفع رأسك قليلاً لتنظر إلى موضع السجود\n3. حافظ على ثبات قدميك على الأرض</string>
+
+    <!-- Buttons -->
+    <string name="show_tutorial">عرض الدرس</string>
+    <string name="finish_practice">إنهاء التدريب</string>
+
+    <!-- Progress Tracking -->
+    <string name="progress_tracking_title">تتبع التقدم</string>
+    <string name="overall_progress_summary">ملخص التقدم الإجمالي</string>
+    <string name="total_minutes">دقيقة</string>
+    <string name="practice_sessions2">جلسة تدريب</string>
+    <string name="average_accuracy">متوسط الدقة</string>
+
+    <!-- Practice Calendar -->
+    <string name="practice_calendar">سجل التدريب</string>
+    <string name="previous_month">الشهر السابق</string>
+    <string name="next_month">الشهر التالي</string>
+    <string name="low_accuracy">دقة منخفضة</string>
+    <string name="medium_accuracy">دقة متوسطة</string>
+    <string name="high_accuracy">دقة عالية</string>
+
+    <!-- Progress Charts -->
+    <string name="progress_charts">رسوم بيانية للتقدم</string>
+    <string name="movement_accuracy">دقة الحركات</string>
+    <string name="recitation_accuracy">دقة التلاوة</string>
+    <string name="bowing_position">وضع الركوع</string>
+    <string name="prostration_position">وضع السجود</string>
+    <string name="sitting_position">وضع الجلوس</string>
+
+    <!-- Areas Needing Improvement -->
+    <string name="areas_needing_improvement">مجالات تحتاج إلى تحسين</string>
+    <string name="improvement_icon_description">رمز التحسين</string>
+    <string name="prostration_form">شكل السجود</string>
+    <string name="prostration_improvement_suggestion">يجب توجيه أصابع القدمين نحو القبلة ووضع الجبهة والأنف على الأرض بشكل صحيح</string>
+    <string name="recitation_pronunciation">نطق التلاوة</string>
+    <string name="recitation_improvement_suggestion">لديك صعوبة في نطق بعض الحروف العربية، خاصة حرف العين والحاء</string>
+    <string name="consistency_practice">انتظام التدريب</string>
+    <string name="consistency_improvement_suggestion">ممارسة التدريب بانتظام ستساعدك على تطوير مهاراتك بشكل أسرع. حاول الالتزام بجدول منتظم</string>
+    <string name="view_tutorial">عرض الدرس</string>
+    <string name="set_reminder">ضبط تذكير</string>
+
+    <!-- Achievements and Badges -->
+    <string name="achievements_and_badges">الإنجازات والشارات</string>
+    <string name="earned_badges">الشارات المكتسبة</string>
+    <string name="badge_description">شارة</string>
+    <string name="consistency_badge">المثابرة</string>
+    <string name="accuracy_badge">الدقة</string>
+    <string name="dedication_badge">التفاني</string>
+    <string name="mastery_badge">الإتقان</string>
+    <string name="perfectionist_badge">الكمال</string>
+    <string name="completion_badge">الإكمال</string>
+    <string name="next_milestone">المعلم التالي</string>
+    <string name="milestone_icon_description">رمز المعلم</string>
+    <string name="mastery_milestone">شارة الإتقان</string>
+    <string name="mastery_milestone_description">أكمل 20 جلسة تدريب بدقة تزيد عن 80٪ للحصول على شارة الإتقان</string>
+
+    <!-- Settings Page -->
+    <string name="settings_title">الإعدادات</string>
+
+    <!-- Profile Section -->
+    <string name="profile_settings">إعدادات الملف الشخصي</string>
+    <string name="profile_picture_description">صورة الملف الشخصي</string>
+    <string name="edit_profile_description">تعديل الملف الشخصي</string>
+    <string name="change_password">تغيير كلمة المرور</string>
+    <string name="change_password_description">زر تغيير كلمة المرور</string>
+    <string name="language_settings">إعدادات اللغة</string>
+    <string name="language_description">زر تغيير اللغة</string>
+    <string name="arrow_description">سهم للقائمة</string>
+
+    <!-- Privacy Controls -->
+    <string name="privacy_settings">إعدادات الخصوصية</string>
+    <string name="data_storage">تخزين البيانات</string>
+    <string name="data_storage_description">زر تخزين البيانات</string>
+    <string name="data_storage_description_text">تخزين بيانات التدريب لتحليل التقدم</string>
+    <string name="camera_access">الوصول للكاميرا</string>
+    <string name="camera_access_description">زر الوصول للكاميرا</string>
+    <string name="camera_access_description_text">السماح للتطبيق باستخدام الكاميرا لتحليل الحركة</string>
+    <string name="microphone_access">الوصول للميكروفون</string>
+    <string name="microphone_access_description">زر الوصول للميكروفون</string>
+    <string name="microphone_access_description_text">السماح للتطبيق باستخدام الميكروفون لتحليل الصوت</string>
+    <string name="delete_all_data">حذف جميع البيانات</string>
+    <string name="delete_data_description">زر حذف البيانات</string>
+
+    <!-- Notification Settings -->
+    <string name="notification_settings">إعدادات الإشعارات</string>
+    <string name="daily_reminders">التذكيرات اليومية</string>
+    <string name="daily_reminder_description">زر التذكيرات اليومية</string>
+    <string name="daily_reminders_description">إرسال تذكيرات يومية للتدريب</string>
+    <string name="achievement_notifications">إشعارات الإنجازات</string>
+    <string name="achievement_notification_description">زر إشعارات الإنجازات</string>
+    <string name="achievement_notifications_description">إعلامك عند تحقيق إنجاز جديد</string>
+    <string name="reminder_time">وقت التذكير</string>
+    <string name="reminder_time_description">زر وقت التذكير</string>
+    <string name="reminder_time_description_text">ضبط الوقت اليومي للتذكير بالتدريب</string>
+
+    <!-- Feedback Settings -->
+    <string name="feedback_settings">إعدادات التغذية الراجعة</string>
+    <string name="voice_feedback">التعليق الصوتي</string>
+    <string name="voice_feedback_description">زر التعليق الصوتي</string>
+    <string name="voice_feedback_description_text">تشغيل تعليقات صوتية أثناء التدريب</string>
+    <string name="vibration_feedback">تنبيه الاهتزاز</string>
+    <string name="vibration_feedback_description">زر تنبيه الاهتزاز</string>
+    <string name="vibration_feedback_description_text">اهتزاز الجهاز عند اكتشاف خطأ</string>
+    <string name="feedback_volume">مستوى الصوت</string>
+    <string name="feedback_volume_description">تعديل مستوى صوت التعليقات</string>
+
+    <!-- Practice Settings -->
+    <string name="practice_settings">إعدادات التدريب</string>
+    <string name="difficulty_level">مستوى الصعوبة</string>
+    <string name="difficulty_level_description">ضبط مستوى صعوبة التدريب</string>
+    <string name="easy_difficulty">سهل</string>
+    <string name="medium_difficulty">متوسط</string>
+    <string name="hard_difficulty">صعب</string>
+    <string name="pose_detection_sensitivity">حساسية اكتشاف الوضعية</string>
+    <string name="sensitivity_description">ضبط حساسية اكتشاف الحركة</string>
+    <string name="low_sensitivity">منخفضة</string>
+    <string name="medium_sensitivity">متوسطة</string>
+    <string name="high_sensitivity">عالية</string>
+    <string name="camera_calibration">معايرة الكاميرا</string>
+    <string name="calibration_description">معايرة الكاميرا لتحسين الدقة</string>
+    <string name="camera_calibration_description">ضبط الكاميرا للحصول على أفضل أداء</string>
+    <string name="calibrate">معايرة</string>
+
+    <!-- About Section -->
+    <string name="about_section">حول التطبيق</string>
+    <string name="app_version">إصدار التطبيق</string>
+    <string name="app_version_description">معلومات عن إصدار التطبيق</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+    <string name="privacy_policy_description">عرض سياسة الخصوصية</string>
+    <string name="terms_of_service">شروط الخدمة</string>
+    <string name="terms_description">عرض شروط الخدمة</string>
+    <string name="contact_support">التواصل مع الدعم</string>
+    <string name="support_description">التواصل مع فريق الدعم</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="logout_description">تسجيل الخروج من الحساب</string>
+
+    <!-- Help & Support -->
+    <string name="help_support_title">المساعدة والدعم</string>
+    <string name="search_help_hint">ابحث عن المساعدة</string>
+    <string name="search_icon_description">أيقونة البحث</string>
+
+    <!-- Quick Help -->
+    <string name="quick_help">مساعدة سريعة</string>
+    <string name="help_category_icon_description">أيقونة فئة المساعدة</string>
+    <string name="camera_setup">إعداد الكاميرا</string>
+    <string name="posture_analysis">تحليل الوضعية</string>
+    <string name="voice_recognition">التعرف على الصوت</string>
+    <string name="account_setup">إعداد الحساب</string>
+
+    <!-- Video Tutorials -->
+    <string name="video_tutorials">مقاطع فيديو تعليمية</string>
+    <string name="tutorial_thumbnail_description">صورة مصغرة للفيديو التعليمي</string>
+    <string name="play_video_description">تشغيل الفيديو</string>
+    <string name="see_all_videos">عرض جميع مقاطع الفيديو</string>
+    <string name="see_all_description">عرض الكل</string>
+
+    <string name="tutorial_intro_title">مقدمة عن التطبيق</string>
+    <string name="tutorial_intro_desc">تعرف على كيفية استخدام التطبيق وميزاته الأساسية</string>
+    <string name="video_duration_3min">3 دقائق</string>
+
+    <string name="tutorial_practice_title">كيفية التدريب على الصلاة</string>
+    <string name="tutorial_practice_desc">دليل كامل لاستخدام وضع التدريب والتحليل المباشر</string>
+    <string name="video_duration_5min">5 دقائق</string>
+
+    <string name="tutorial_tracking_title">تتبع التقدم الشخصي</string>
+    <string name="tutorial_tracking_desc">تعلم كيفية مراقبة تقدمك وتحسين أدائك</string>
+    <string name="video_duration_4min">4 دقائق</string>
+
+    <!-- FAQs -->
+    <string name="faq_title">الأسئلة الشائعة</string>
+    <string name="expand_faq_description">توسيع السؤال</string>
+    <string name="see_all_faqs">عرض جميع الأسئلة الشائعة</string>
+
+    <string name="faq_1_question">كيف يعمل تحليل الوضعية؟</string>
+    <string name="faq_1_answer">يستخدم التطبيق الذكاء الاصطناعي وتقنية رؤية الكمبيوتر لتحليل وضعية جسمك أثناء الصلاة. عندما تقف أمام الكاميرا، يقوم التطبيق بتتبع 33 نقطة رئيسية في جسمك ومقارنتها بنماذج الوضعيات الصحيحة. يتم تحليل الزوايا والمواقع النسبية لتحديد مدى دقة وضعيتك وتقديم اقتراحات للتحسين.</string>
+
+    <string name="faq_2_question">كيف أضبط إعدادات الخصوصية؟</string>
+    <string name="faq_2_answer">يمكنك ضبط إعدادات الخصوصية من خلال صفحة الإعدادات. انتقل إلى علامة التبويب الإعدادات، ثم اختر "إعدادات الخصوصية". من هناك، يمكنك التحكم في كيفية تخزين البيانات، والوصول إلى الكاميرا والميكروفون، وحذف بياناتك بالكامل إذا رغبت في ذلك. نحن نأخذ خصوصيتك على محمل الجد ولا نشارك بياناتك مع أي طرف ثالث.</string>
+
+    <string name="faq_3_question">هل يعمل التطبيق بدون اتصال بالإنترنت؟</string>
+    <string name="faq_3_answer">نعم، يمكن استخدام معظم ميزات التطبيق بدون اتصال بالإنترنت. تعمل وظائف تحليل الوضعية والتعرف على الصوت محليًا على جهازك. ومع ذلك، بعض الميزات مثل مزامنة التقدم عبر أجهزة متعددة أو تحميل مقاطع فيديو تعليمية جديدة قد تتطلب اتصالاً بالإنترنت.</string>
+
+    <string name="faq_4_question">كيف يمكنني معايرة الكاميرا للحصول على أفضل النتائج؟</string>
+    <string name="faq_4_answer">لمعايرة الكاميرا، انتقل إلى صفحة الإعدادات واختر "إعدادات التدريب"، ثم انقر على "معايرة الكاميرا". سيرشدك التطبيق خلال عملية المعايرة التي تتضمن الوقوف على مسافة مناسبة من الكاميرا والتأكد من ظهور جسمك بالكامل في الإطار. يُفضل إجراء المعايرة في غرفة ذات إضاءة جيدة وخلفية بسيطة للحصول على أفضل النتائج.</string>
+
+    <!-- Contact Support -->
+    <string name="contact_support_title">تواصل مع فريق الدعم</string>
+    <string name="contact_support_message">هل لديك سؤال أو مشكلة؟ فريق الدعم لدينا جاهز لمساعدتك.</string>
+    <string name="email_icon_description">أيقونة البريد الإلكتروني</string>
+    <string name="email_support">راسلنا عبر البريد الإلكتروني</string>
+    <string name="form_icon_description">أيقونة النموذج</string>
+    <string name="support_form">نموذج الدعم</string>
+    <string name="chat_icon_description">أيقونة الدردشة</string>
+    <string name="live_chat">الدردشة المباشرة</string>
+    <string name="chat_status_online">متاح الآن</string>
+    <string name="arrow_icon_description">أيقونة السهم</string>
+    <string name="need_help_button">تحتاج مساعدة؟</string>
+</resources>
